@@ -214,12 +214,12 @@ msgstr "<b>Teckensnittsanpassning</b>"
 
 #: ../data/ui/lxappearance.glade.h:40
 msgid "Sub-pixel geometry: "
-msgstr "Delpixelgeometri: "
+msgstr "Geometri för delpixlar: "
 
 # den här översättningen är jag inte särdeles stolt över //brother
 #: ../data/ui/lxappearance.glade.h:41
 msgid "<b>Sub-pixel geometry</b>"
-msgstr "<b>Delpixelgeometri</b>"
+msgstr "<b>Geometri för delpixlar</b>"
 
 #: ../data/ui/lxappearance.glade.h:42
 msgid "Font"
