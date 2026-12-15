@@ -179,9 +179,8 @@ msgid ""
 "theme on-the-fly. So your changes here might not be fully applied to all "
 "applications till next login."
 msgstr ""
-"<b>OBS!</b> Alla skrivbordsprogram har inte stöd för att byta tema för "
-"muspekaren under drift. Vissa ändringar här slår därför igenom först nästa "
-"gång du loggar in."
+"<b>OBS:</b> Alla skrivbordsprogram har inte stöd för att byta muspekartema "
+"under drift. Vissa ändringar slår igenom först när du loggar in igen."
 
 #: ../data/ui/lxappearance.glade.h:33
 msgid "Mouse Cursor"
