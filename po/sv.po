@@ -33,7 +33,7 @@ msgstr "windows;preferences;settings;theme;style;appearance;"
 
 #: ../data/ui/about.glade.in.h:1
 msgid "Copyright (C) 2008-2025 LXDE Project"
-msgstr "Copyright © 2008-2025 LXDE Projektet och dess medhjälpare"
+msgstr "Copyright © 2008-2025 LXDE-projektet"
 
 #: ../data/ui/about.glade.in.h:2
 msgid "Customizes look and feel of your desktop"
@@ -247,7 +247,7 @@ msgstr "<b>GUI-alternativ</b>"
 
 #: ../data/ui/lxappearance.glade.h:48
 msgid "Keyboard theme:"
-msgstr "Tangentbordsupplägg:"
+msgstr "Tangentbordstema:"
 
 #: ../data/ui/lxappearance.glade.h:49
 msgid "<b>Keyboard Options</b>"
