@@ -45,19 +45,17 @@ msgid "translator-credits"
 msgstr ""
 "Martin Bagge <brother@bsnet.se>\n"
 "\n"
-"Fel på översättningen? Kontakta då tp-sv@listor.tp-sv.se med dina "
-"kommentarer!"
+"Fel på översättningen? Kontakta då tp-sv@listor.tp-sv.se med dina kommentarer!"
 
 #: ../data/ui/lxappearance.glade.h:1
-#, fuzzy
 #| msgid "Customize Look and Feel"
 msgctxt "Title"
 msgid "Customize Look and Feel"
-msgstr "Hantera utseende och beteende"
+msgstr "Anpassa utseende och beteende"
 
 #: ../data/ui/lxappearance.glade.h:2
 msgid "Preview of the selected widget style"
-msgstr "Förhandsvisning av aktuell widget-stil"
+msgstr "Förhandsgranska den valda komponentstilen"
 
 #: ../data/ui/lxappearance.glade.h:3
 msgid "_File"
@@ -93,7 +91,7 @@ msgstr "Sida 1"
 
 #: ../data/ui/lxappearance.glade.h:11
 msgid "column"
-msgstr ""
+msgstr "kolumn"
 
 #: ../data/ui/lxappearance.glade.h:12
 msgid "Page2"
@@ -105,11 +103,11 @@ msgstr "Standardteckensnitt:"
 
 #: ../data/ui/lxappearance.glade.h:14
 msgid "Widget"
-msgstr "Widget"
+msgstr "Komponent"
 
 #: ../data/ui/lxappearance.glade.h:15 ../src/color-scheme.c:312
 msgid "Color scheme is not supported by currently selected widget theme."
-msgstr "Färgchemat stöds inte av widget-temat som är valt."
+msgstr "Det valda temat stöder inte färgschemat."
 
 #: ../data/ui/lxappearance.glade.h:16
 msgid "Use customized color scheme"
@@ -117,7 +115,7 @@ msgstr "Använd anpassat färgschema"
 
 #: ../data/ui/lxappearance.glade.h:17
 msgid "Normal windows:"
-msgstr "Normalt fönster:"
+msgstr "Normala fönster:"
 
 #: ../data/ui/lxappearance.glade.h:18
 msgid "Text windows:"
@@ -125,7 +123,7 @@ msgstr "Textfönster:"
 
 #: ../data/ui/lxappearance.glade.h:19
 msgid "Selected items:"
-msgstr "Valda alternativ:"
+msgstr "Markerade objekt:"
 
 #: ../data/ui/lxappearance.glade.h:20
 msgid "Tooltips:"
@@ -165,7 +163,7 @@ msgstr "Förhandsgranska valt muspekartema"
 
 #: ../data/ui/lxappearance.glade.h:29
 msgid "Size of cursors"
-msgstr "Storlek på pekare"
+msgstr "Storlek på muspekare"
 
 #: ../data/ui/lxappearance.glade.h:30
 msgid "Smaller"
@@ -204,25 +202,25 @@ msgstr "<b>Kantutjämning</b>"
 # hinting är oöversatt i gimp också. facterm?
 #: ../data/ui/lxappearance.glade.h:37
 msgid "Enable hinting"
-msgstr "Aktivera hinting"
+msgstr "Aktivera teckensnittsanpassning"
 
 #: ../data/ui/lxappearance.glade.h:38
 msgid "Hinting style: "
-msgstr "Hinting-typ: "
+msgstr "Typ av teckensnittsanpassning: "
 
 # hinting är oöversatt även i gimp. fackterm?
 #: ../data/ui/lxappearance.glade.h:39
 msgid "<b>Hinting</b>"
-msgstr "<b>Hinting</b>"
+msgstr "<b>Teckensnittsanpassning</b>"
 
 #: ../data/ui/lxappearance.glade.h:40
 msgid "Sub-pixel geometry: "
-msgstr "Subpixel-geometri: "
+msgstr "Delpixelgeometri: "
 
 # den här översättningen är jag inte särdeles stolt över //brother
 #: ../data/ui/lxappearance.glade.h:41
 msgid "<b>Sub-pixel geometry</b>"
-msgstr "<b>Subpixel-geometri</b>"
+msgstr "<b>Delpixelgeometri</b>"
 
 #: ../data/ui/lxappearance.glade.h:42
 msgid "Font"
@@ -254,7 +252,7 @@ msgstr "Tangentbordsupplägg:"
 
 #: ../data/ui/lxappearance.glade.h:49
 msgid "<b>Keyboard Options</b>"
-msgstr "<b>Tangentbords-alternativ</b>"
+msgstr "<b>Tangentbordsalternativ</b>"
 
 #: ../data/ui/lxappearance.glade.h:50
 msgid "Play event sounds"
@@ -270,7 +268,7 @@ msgstr "<b>Ljudeffekt</b>"
 
 #: ../data/ui/lxappearance.glade.h:53
 msgid "Enable _accessibility in GTK+ applications"
-msgstr "Aktivera _tillgänglighet i GTK+-applikationer"
+msgstr "Aktivera _tillgänglighet i GTK+-program"
 
 #: ../data/ui/lxappearance.glade.h:54
 msgid "<b>Accessibility</b>"
@@ -281,11 +279,10 @@ msgid "Other"
 msgstr "Annat"
 
 #: ../data/ui/lxappearance.glade.h:56
-#, fuzzy
 #| msgid "None"
 msgctxt "Sub-pixel geometry"
 msgid "None"
-msgstr "Ingen"
+msgstr "Inget"
 
 #: ../data/ui/lxappearance.glade.h:57
 msgid "RGB"
@@ -304,11 +301,10 @@ msgid "VBGR"
 msgstr "VBGR"
 
 #: ../data/ui/lxappearance.glade.h:61
-#, fuzzy
 #| msgid "None"
 msgctxt "Hinting style"
 msgid "None"
-msgstr "Ingen"
+msgstr "Inget"
 
 #: ../data/ui/lxappearance.glade.h:62
 msgid "Slight"
@@ -328,11 +324,11 @@ msgstr "Samma som menyalternativ"
 
 #: ../data/ui/lxappearance.glade.h:66
 msgid "Small toolbar icon"
-msgstr "Liten ikon i vertygsfält"
+msgstr "Liten ikon i verktygsfältet"
 
 #: ../data/ui/lxappearance.glade.h:67
 msgid "Large toolbar icon"
-msgstr "Stor ikon i vertygsfält"
+msgstr "Stor ikon i verktygsfältet"
 
 #: ../data/ui/lxappearance.glade.h:68
 msgid "Same as buttons"
@@ -360,7 +356,7 @@ msgstr "Text under ikoner"
 
 #: ../data/ui/lxappearance.glade.h:74
 msgid "Text beside icons"
-msgstr "Text brevid ikoner"
+msgstr "Text bredvid ikoner"
 
 #: ../src/utils.c:228
 msgid "Select an icon theme"
