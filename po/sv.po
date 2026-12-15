@@ -55,7 +55,7 @@ msgstr "Anpassa utseende och beteende"
 
 #: ../data/ui/lxappearance.glade.h:2
 msgid "Preview of the selected widget style"
-msgstr "Förhandsvisning av aktuell widget-stil"
+msgstr "Förhandsgranska den valda komponentstilen"
 
 #: ../data/ui/lxappearance.glade.h:3
 msgid "_File"
@@ -107,7 +107,7 @@ msgstr "Widget"
 
 #: ../data/ui/lxappearance.glade.h:15 ../src/color-scheme.c:312
 msgid "Color scheme is not supported by currently selected widget theme."
-msgstr "Färgchemat stöds inte av widget-temat som är valt."
+msgstr "Det valda komponenttemat stöder inte färgschemat."
 
 #: ../data/ui/lxappearance.glade.h:16
 msgid "Use customized color scheme"
@@ -115,7 +115,7 @@ msgstr "Använd anpassat färgschema"
 
 #: ../data/ui/lxappearance.glade.h:17
 msgid "Normal windows:"
-msgstr "Normalt fönster:"
+msgstr "Normala fönster:"
 
 #: ../data/ui/lxappearance.glade.h:18
 msgid "Text windows:"
@@ -123,7 +123,7 @@ msgstr "Textfönster:"
 
 #: ../data/ui/lxappearance.glade.h:19
 msgid "Selected items:"
-msgstr "Valda alternativ:"
+msgstr "Markerade objekt:"
 
 #: ../data/ui/lxappearance.glade.h:20
 msgid "Tooltips:"
@@ -163,7 +163,7 @@ msgstr "Förhandsgranska valt muspekartema"
 
 #: ../data/ui/lxappearance.glade.h:29
 msgid "Size of cursors"
-msgstr "Storlek på pekare"
+msgstr "Storlek på muspekare"
 
 #: ../data/ui/lxappearance.glade.h:30
 msgid "Smaller"
@@ -179,9 +179,8 @@ msgid ""
 "theme on-the-fly. So your changes here might not be fully applied to all "
 "applications till next login."
 msgstr ""
-"<b>OBS!</b> Alla skrivbordsprogram har inte stöd för att byta tema för "
-"muspekaren under drift. Vissa ändringar här slår därför igenom först nästa "
-"gång du loggar in."
+"<b>OBS:</b> Alla skrivbordsprogram har inte stöd för att byta muspekartema "
+"under drift. Vissa ändringar slår igenom först när du loggar in igen."
 
 #: ../data/ui/lxappearance.glade.h:33
 msgid "Mouse Cursor"
@@ -215,12 +214,12 @@ msgstr "<b>Hinting</b>"
 
 #: ../data/ui/lxappearance.glade.h:40
 msgid "Sub-pixel geometry: "
-msgstr "Subpixel-geometri: "
+msgstr "Delpixelgeometri: "
 
 # den här översättningen är jag inte särdeles stolt över //brother
 #: ../data/ui/lxappearance.glade.h:41
 msgid "<b>Sub-pixel geometry</b>"
-msgstr "<b>Subpixel-geometri</b>"
+msgstr "<b>Delpixelgeometri</b>"
 
 #: ../data/ui/lxappearance.glade.h:42
 msgid "Font"
@@ -252,7 +251,7 @@ msgstr "Tangentbordsupplägg:"
 
 #: ../data/ui/lxappearance.glade.h:49
 msgid "<b>Keyboard Options</b>"
-msgstr "<b>Tangentbords-alternativ</b>"
+msgstr "<b>Tangentbordsalternativ</b>"
 
 #: ../data/ui/lxappearance.glade.h:50
 msgid "Play event sounds"
@@ -282,7 +281,7 @@ msgstr "Annat"
 #| msgid "None"
 msgctxt "Sub-pixel geometry"
 msgid "None"
-msgstr "Ingen"
+msgstr "Inget"
 
 #: ../data/ui/lxappearance.glade.h:57
 msgid "RGB"
@@ -304,7 +303,7 @@ msgstr "VBGR"
 #| msgid "None"
 msgctxt "Hinting style"
 msgid "None"
-msgstr "Ingen"
+msgstr "Inget"
 
 #: ../data/ui/lxappearance.glade.h:62
 msgid "Slight"
@@ -324,11 +323,11 @@ msgstr "Samma som menyalternativ"
 
 #: ../data/ui/lxappearance.glade.h:66
 msgid "Small toolbar icon"
-msgstr "Liten ikon i vertygsfält"
+msgstr "Liten ikon i verktygsfältet"
 
 #: ../data/ui/lxappearance.glade.h:67
 msgid "Large toolbar icon"
-msgstr "Stor ikon i vertygsfält"
+msgstr "Stor ikon i verktygsfältet"
 
 #: ../data/ui/lxappearance.glade.h:68
 msgid "Same as buttons"
@@ -356,7 +355,7 @@ msgstr "Text under ikoner"
 
 #: ../data/ui/lxappearance.glade.h:74
 msgid "Text beside icons"
-msgstr "Text brevid ikoner"
+msgstr "Text bredvid ikoner"
 
 #: ../src/utils.c:228
 msgid "Select an icon theme"
